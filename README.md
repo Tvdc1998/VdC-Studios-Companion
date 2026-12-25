@@ -12,6 +12,7 @@ A metadata companion app for Jellyfin. Built for the **VdC Studios** group.
 - Manage images: posters, backdrops, and other artwork via an image editor and search.
 - Request media through Seerr (Overseerr/Jellyseerr) integration.
 - Fast, mobile-first UI with icon-based controls and two-column library grids.
+- Manual update check against the GitHub releases page (download icon in the header).
 
 ## Tech stack
 
