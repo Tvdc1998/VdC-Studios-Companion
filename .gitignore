@@ -48,3 +48,11 @@ example
 # generated native folders
 /ios
 /android
+
+# source code (kept private)
+/src/
+/app.json
+/package.json
+/package-lock.json
+/tsconfig.json
+/expo-env.d.ts
